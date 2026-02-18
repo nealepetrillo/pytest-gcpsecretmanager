@@ -1,6 +1,6 @@
 [project]
 name = "pytest-gcpsecretmanager"
-version = "0.1.0"
+version = "0.2.0"
 description = "A PyTest plugin for mocking GCP's Secret Manager"
 authors = [
     {name = "Neale Petrillo",email = "neale.a.petrillo@gmail.com"}
